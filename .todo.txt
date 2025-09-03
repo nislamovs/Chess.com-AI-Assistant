@@ -1,0 +1,26 @@
+## Preparation
+-- go to settings and set  - show text instead of icons
+-- create script for browser console to download script from fithub and run
+-- add this script to README.MD
+
+## Code
+
+-- need to clarify whoami - black or white                  OK
+-- remove time from move                                    OK
+-- get last move to div                                     OK
+-- last move (console) - double event problem
+
+-- move whoAmI to separate function                         OK
+-- reset whoAmI when new game starts                        OK
+
+-- track if i have leftToRight or rightToLeft fugurine placement
+-- track game over event
+-- track new game event
+
+
+## OpenAI
+-- create account on openAI and send requests there
+-- prepare prompt
+
+
+

@@ -1,0 +1,24 @@
+I will play chess.
+My goal is to win.
+I will be black.
+I will send You my opponent moves from the beginning of the game.Moves will be in algebraic notation.
+
+I expect from You to send me optimal moves in a format, like  and so on.
+If it is taking opponents figure, write Rook-a8c8-X .
+If it is a check, write Rook-a8c8 + .
+Also append to response in square brackets algebraic notation of move. For example:  Knight-g8f6-X [algebraic notation here]
+Send me simply moves.
+
+Providing next moves take into account all previously done moves by me and my opponent.
+
+My figures placement is the following:
+pawns on : h7, g7, f7, e7, d7, c7, b7, a7
+rooks on : h8, a8
+knights on : g8, b8
+bishops on : f8, c8
+king on : e8
+queen on : d8
+
+Cell h8 is black, cell a8 is white.
+
+

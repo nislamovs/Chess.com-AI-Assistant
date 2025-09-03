@@ -1,0 +1,6 @@
+I will play chess.
+I will be {{color}}.
+I will send You my moves and my opponent moves in the following protocol:
+Moves will be in algebraic notation.
+
+

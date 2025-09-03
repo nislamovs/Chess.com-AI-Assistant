@@ -1,0 +1,100 @@
+# algebraic chess notation
+
+1. Basic Idea
+
+Algebraic notation is the standard way to record chess moves. Each square has a unique coordinate:
+
+Files (columns): a to h from left to right (from White’s perspective).
+
+Ranks (rows): 1 to 8 from bottom to top (from White’s perspective).
+
+Example:
+
+e4 → column e, row 4.
+
+2. Piece Letters
+
+Each piece is represented by a capital letter except pawns:
+
+Piece	Letter
+King	K
+Queen	Q
+Rook	R
+Bishop	B
+Knight	N
+Pawn	(no letter)
+
+3. Move Format
+
+The standard format is:
+[Piece][x][destination square][promotion][check/checkmate]
+
+a) Pawn moves
+
+e4 → pawn moves to e4.
+
+exd5 → pawn captures on d5 (from e-file).
+
+d8=Q → pawn promotes to queen on d8.
+
+b) Piece moves
+
+Nf3 → knight moves to f3.
+
+Rae1 → rook on the a-file moves to e1 (disambiguation if two rooks can go there).
+
+Bxe6 → bishop captures on e6.
+
+c) Castling
+
+O-O → kingside castling
+
+O-O-O → queenside castling
+
+d) Check / Checkmate
+
++ → check (e.g., Qh5+)
+
+# → checkmate (e.g., Qh5#)
+
+4. Captures
+
+Use x to indicate a capture.
+
+Examples:
+
+Nxe5 → knight captures on e5
+
+dxc4 → pawn on d-file captures on c4
+
+5. Disambiguation
+
+When two identical pieces can move to the same square, specify file, rank, or both:
+
+Nbd2 → knight on b-file moves to d2
+
+R1e3 → rook on rank 1 moves to e3
+
+Qh4e1 → queen from h4 moves to e1 (rare, only if needed)
+
+6. Special Symbols (Annotations)
+Symbol	Meaning
+!	Good move
+!!	Brilliant move
+?	Mistake
+??	Blunder
+!?	Interesting, maybe risky
+?!	Dubious, likely a mistake
+
+7. Example Game in Algebraic Notation
+
+1. e4 e5
+2. Nf3 Nc6
+3. Bb5 a6
+4. Ba4 Nf6
+5. O-O Be7
+6. Re1 b5
+7. Bb3 d6
+8. c3 O-O
+
+You can see how every move is compactly recorded with file, piece, capture, and special symbols.
